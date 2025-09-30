@@ -1,0 +1,9 @@
+{
+  "$schema": "http://json.schemastore.org/spa.proxy.manifest",
+  "SpaProxyServerUrl": "http://localhost:5173",
+  "ServerUrl": "https://localhost:7162",
+  "WorkingDirectory": "..\\reactapp1.client",
+  "LaunchCommand": "npm run dev",
+  "MaxTimeoutInSeconds": 120,
+  "KeepRunning": false
+}

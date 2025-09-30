@@ -1,0 +1,16 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "reactapp1.client\\reactapp1.client.esproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "ReactApp1.Server\\ReactApp1.Server.csproj",
+        "Action": "Start",
+        "DebugTarget": "http"
+      }
+    ]
+  }
+]

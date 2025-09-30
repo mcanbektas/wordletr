@@ -1,0 +1,384 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{372AB1E8-7CBB-9DB4-7313-847C4133320E}|reactapp1.client\\reactapp1.client.esproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.client\\src\\app.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{372AB1E8-7CBB-9DB4-7313-847C4133320E}|reactapp1.client\\reactapp1.client.esproj|solutionrelative:reactapp1.client\\src\\app.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{372AB1E8-7CBB-9DB4-7313-847C4133320E}|reactapp1.client\\reactapp1.client.esproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.client\\src\\api.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{372AB1E8-7CBB-9DB4-7313-847C4133320E}|reactapp1.client\\reactapp1.client.esproj|solutionrelative:reactapp1.client\\src\\api.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{372AB1E8-7CBB-9DB4-7313-847C4133320E}|reactapp1.client\\reactapp1.client.esproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.client\\src\\lib\\tr.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{372AB1E8-7CBB-9DB4-7313-847C4133320E}|reactapp1.client\\reactapp1.client.esproj|solutionrelative:reactapp1.client\\src\\lib\\tr.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{372AB1E8-7CBB-9DB4-7313-847C4133320E}|reactapp1.client\\reactapp1.client.esproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.client\\src\\lib\\storage.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{372AB1E8-7CBB-9DB4-7313-847C4133320E}|reactapp1.client\\reactapp1.client.esproj|solutionrelative:reactapp1.client\\src\\lib\\storage.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{372AB1E8-7CBB-9DB4-7313-847C4133320E}|reactapp1.client\\reactapp1.client.esproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.client\\src\\components\\board.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{372AB1E8-7CBB-9DB4-7313-847C4133320E}|reactapp1.client\\reactapp1.client.esproj|solutionrelative:reactapp1.client\\src\\components\\board.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{372AB1E8-7CBB-9DB4-7313-847C4133320E}|reactapp1.client\\reactapp1.client.esproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.client\\src\\components\\keyboard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{372AB1E8-7CBB-9DB4-7313-847C4133320E}|reactapp1.client\\reactapp1.client.esproj|solutionrelative:reactapp1.client\\src\\components\\keyboard.tsx||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{372AB1E8-7CBB-9DB4-7313-847C4133320E}|reactapp1.client\\reactapp1.client.esproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.client\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{372AB1E8-7CBB-9DB4-7313-847C4133320E}|reactapp1.client\\reactapp1.client.esproj|solutionrelative:reactapp1.client\\src\\index.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{372AB1E8-7CBB-9DB4-7313-847C4133320E}|reactapp1.client\\reactapp1.client.esproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.client\\src\\store\\game.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{372AB1E8-7CBB-9DB4-7313-847C4133320E}|reactapp1.client\\reactapp1.client.esproj|solutionrelative:reactapp1.client\\src\\store\\game.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25D88C1E-1BED-4DD2-AE11-CC37151A03F7}|ReactApp1.Server\\ReactApp1.Server.csproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25D88C1E-1BED-4DD2-AE11-CC37151A03F7}|ReactApp1.Server\\ReactApp1.Server.csproj|solutionrelative:reactapp1.server\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{372AB1E8-7CBB-9DB4-7313-847C4133320E}|reactapp1.client\\reactapp1.client.esproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.client\\src\\types.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}",
+      "RelativeMoniker": "D:0:0:{372AB1E8-7CBB-9DB4-7313-847C4133320E}|reactapp1.client\\reactapp1.client.esproj|solutionrelative:reactapp1.client\\src\\types.ts||{0F2454B1-A556-402D-A7D0-1FDE7F99DEE0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{372AB1E8-7CBB-9DB4-7313-847C4133320E}|reactapp1.client\\reactapp1.client.esproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.client\\tailwind.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{372AB1E8-7CBB-9DB4-7313-847C4133320E}|reactapp1.client\\reactapp1.client.esproj|solutionrelative:reactapp1.client\\tailwind.config.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25D88C1E-1BED-4DD2-AE11-CC37151A03F7}|ReactApp1.Server\\ReactApp1.Server.csproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.server\\spa.proxy.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{25D88C1E-1BED-4DD2-AE11-CC37151A03F7}|ReactApp1.Server\\ReactApp1.Server.csproj|solutionrelative:reactapp1.server\\spa.proxy.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25D88C1E-1BED-4DD2-AE11-CC37151A03F7}|ReactApp1.Server\\ReactApp1.Server.csproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.server\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{25D88C1E-1BED-4DD2-AE11-CC37151A03F7}|ReactApp1.Server\\ReactApp1.Server.csproj|solutionrelative:reactapp1.server\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25D88C1E-1BED-4DD2-AE11-CC37151A03F7}|ReactApp1.Server\\ReactApp1.Server.csproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.server\\services\\puzzleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25D88C1E-1BED-4DD2-AE11-CC37151A03F7}|ReactApp1.Server\\ReactApp1.Server.csproj|solutionrelative:reactapp1.server\\services\\puzzleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25D88C1E-1BED-4DD2-AE11-CC37151A03F7}|ReactApp1.Server\\ReactApp1.Server.csproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.server\\services\\dictionaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25D88C1E-1BED-4DD2-AE11-CC37151A03F7}|ReactApp1.Server\\ReactApp1.Server.csproj|solutionrelative:reactapp1.server\\services\\dictionaryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25D88C1E-1BED-4DD2-AE11-CC37151A03F7}|ReactApp1.Server\\ReactApp1.Server.csproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.server\\services\\scoringservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25D88C1E-1BED-4DD2-AE11-CC37151A03F7}|ReactApp1.Server\\ReactApp1.Server.csproj|solutionrelative:reactapp1.server\\services\\scoringservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25D88C1E-1BED-4DD2-AE11-CC37151A03F7}|ReactApp1.Server\\ReactApp1.Server.csproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.server\\dtos\\gamedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25D88C1E-1BED-4DD2-AE11-CC37151A03F7}|ReactApp1.Server\\ReactApp1.Server.csproj|solutionrelative:reactapp1.server\\dtos\\gamedtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25D88C1E-1BED-4DD2-AE11-CC37151A03F7}|ReactApp1.Server\\ReactApp1.Server.csproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.server\\services\\wordseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{25D88C1E-1BED-4DD2-AE11-CC37151A03F7}|ReactApp1.Server\\ReactApp1.Server.csproj|solutionrelative:reactapp1.server\\services\\wordseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{25D88C1E-1BED-4DD2-AE11-CC37151A03F7}|ReactApp1.Server\\ReactApp1.Server.csproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{25D88C1E-1BED-4DD2-AE11-CC37151A03F7}|ReactApp1.Server\\ReactApp1.Server.csproj|solutionrelative:reactapp1.server\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C8221D9B-257D-4017-B12C-4EDEED5BD5BD}|ReactApp1.Infrastructure\\ReactApp1.Infrastructure.csproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.infrastructure\\data\\appdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C8221D9B-257D-4017-B12C-4EDEED5BD5BD}|ReactApp1.Infrastructure\\ReactApp1.Infrastructure.csproj|solutionrelative:reactapp1.infrastructure\\data\\appdb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A69F126D-964A-40BB-AA81-3FF960438E82}|ReactApp1.Core\\ReactApp1.Core.csproj|c:\\users\\sklfr\\desktop\\wordle\\reactapp1\\reactapp1.core\\entities\\word.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A69F126D-964A-40BB-AA81-3FF960438E82}|ReactApp1.Core\\ReactApp1.Core.csproj|solutionrelative:reactapp1.core\\entities\\word.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Microsoft.Common.CurrentVersion.targets",
+              "DocumentMoniker": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ToolTip": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\Program Files\\Microsoft Visual Studio\\2022\\Community\\MSBuild\\Current\\Bin\\amd64\\Microsoft.Common.CurrentVersion.targets",
+              "ViewState": "AgIAAN8TAAAAAAAAAAAowOQTAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003801|",
+              "WhenOpened": "2025-09-30T09:16:34.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Keyboard.tsx",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\reactapp1.client\\src\\components\\Keyboard.tsx",
+              "RelativeDocumentMoniker": "reactapp1.client\\src\\components\\Keyboard.tsx",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\reactapp1.client\\src\\components\\Keyboard.tsx",
+              "RelativeToolTip": "reactapp1.client\\src\\components\\Keyboard.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-09-30T08:48:06.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Board.tsx",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\reactapp1.client\\src\\components\\Board.tsx",
+              "RelativeDocumentMoniker": "reactapp1.client\\src\\components\\Board.tsx",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\reactapp1.client\\src\\components\\Board.tsx",
+              "RelativeToolTip": "reactapp1.client\\src\\components\\Board.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-09-30T08:47:37.638Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "game.ts",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\reactapp1.client\\src\\store\\game.ts",
+              "RelativeDocumentMoniker": "reactapp1.client\\src\\store\\game.ts",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\reactapp1.client\\src\\store\\game.ts",
+              "RelativeToolTip": "reactapp1.client\\src\\store\\game.ts",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAgwIEAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-09-30T08:46:55.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "storage.ts",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\reactapp1.client\\src\\lib\\storage.ts",
+              "RelativeDocumentMoniker": "reactapp1.client\\src\\lib\\storage.ts",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\reactapp1.client\\src\\lib\\storage.ts",
+              "RelativeToolTip": "reactapp1.client\\src\\lib\\storage.ts",
+              "ViewState": "AgIAABgAAAAAAAAAAAAcwCQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-09-30T07:42:00.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "tr.ts",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\reactapp1.client\\src\\lib\\tr.ts",
+              "RelativeDocumentMoniker": "reactapp1.client\\src\\lib\\tr.ts",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\reactapp1.client\\src\\lib\\tr.ts",
+              "RelativeToolTip": "reactapp1.client\\src\\lib\\tr.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-09-30T07:41:28.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "types.ts",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\reactapp1.client\\src\\types.ts",
+              "RelativeDocumentMoniker": "reactapp1.client\\src\\types.ts",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\reactapp1.client\\src\\types.ts",
+              "RelativeToolTip": "reactapp1.client\\src\\types.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-09-30T07:41:23.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "index.css",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\reactapp1.client\\src\\index.css",
+              "RelativeDocumentMoniker": "reactapp1.client\\src\\index.css",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\reactapp1.client\\src\\index.css",
+              "RelativeToolTip": "reactapp1.client\\src\\index.css",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAqwGoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-30T07:34:55.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "App.tsx",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\reactapp1.client\\src\\App.tsx",
+              "RelativeDocumentMoniker": "reactapp1.client\\src\\App.tsx",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\reactapp1.client\\src\\App.tsx",
+              "RelativeToolTip": "reactapp1.client\\src\\App.tsx",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-09-29T09:45:13.898Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "api.ts",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\reactapp1.client\\src\\api.ts",
+              "RelativeDocumentMoniker": "reactapp1.client\\src\\api.ts",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\reactapp1.client\\src\\api.ts",
+              "RelativeToolTip": "reactapp1.client\\src\\api.ts",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003213|",
+              "WhenOpened": "2025-09-29T09:45:39.97Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "tailwind.config.js",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\reactapp1.client\\tailwind.config.js",
+              "RelativeDocumentMoniker": "reactapp1.client\\tailwind.config.js",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\reactapp1.client\\tailwind.config.js",
+              "RelativeToolTip": "reactapp1.client\\tailwind.config.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-30T07:34:47.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "spa.proxy.json",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Server\\spa.proxy.json",
+              "RelativeDocumentMoniker": "ReactApp1.Server\\spa.proxy.json",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Server\\spa.proxy.json",
+              "RelativeToolTip": "ReactApp1.Server\\spa.proxy.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-29T10:42:09.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PuzzleService.cs",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Server\\Services\\PuzzleService.cs",
+              "RelativeDocumentMoniker": "ReactApp1.Server\\Services\\PuzzleService.cs",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Server\\Services\\PuzzleService.cs",
+              "RelativeToolTip": "ReactApp1.Server\\Services\\PuzzleService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T08:10:05.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Server\\Program.cs",
+              "RelativeDocumentMoniker": "ReactApp1.Server\\Program.cs",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Server\\Program.cs",
+              "RelativeToolTip": "ReactApp1.Server\\Program.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAkwF4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T12:27:55.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "DictionaryService.cs",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Server\\Services\\DictionaryService.cs",
+              "RelativeDocumentMoniker": "ReactApp1.Server\\Services\\DictionaryService.cs",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Server\\Services\\DictionaryService.cs",
+              "RelativeToolTip": "ReactApp1.Server\\Services\\DictionaryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-29T08:00:36.388Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ScoringService.cs",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Server\\Services\\ScoringService.cs",
+              "RelativeDocumentMoniker": "ReactApp1.Server\\Services\\ScoringService.cs",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Server\\Services\\ScoringService.cs",
+              "RelativeToolTip": "ReactApp1.Server\\Services\\ScoringService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T12:31:38.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Server\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "ReactApp1.Server\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Server\\Properties\\launchSettings.json",
+              "RelativeToolTip": "ReactApp1.Server\\Properties\\launchSettings.json",
+              "ViewState": "AgIAABgAAAAAAAAAAAAwwCMAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-27T08:24:36.727Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "WordSeeder.cs",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Server\\Services\\WordSeeder.cs",
+              "RelativeDocumentMoniker": "ReactApp1.Server\\Services\\WordSeeder.cs",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Server\\Services\\WordSeeder.cs",
+              "RelativeToolTip": "ReactApp1.Server\\Services\\WordSeeder.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvxkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T07:51:55.162Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Server\\appsettings.json",
+              "RelativeDocumentMoniker": "ReactApp1.Server\\appsettings.json",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Server\\appsettings.json",
+              "RelativeToolTip": "ReactApp1.Server\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-26T12:28:21.706Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "GameDtos.cs",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Server\\Dtos\\GameDtos.cs",
+              "RelativeDocumentMoniker": "ReactApp1.Server\\Dtos\\GameDtos.cs",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Server\\Dtos\\GameDtos.cs",
+              "RelativeToolTip": "ReactApp1.Server\\Dtos\\GameDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-27T12:14:53.153Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "AppDb.cs",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Infrastructure\\Data\\AppDb.cs",
+              "RelativeDocumentMoniker": "ReactApp1.Infrastructure\\Data\\AppDb.cs",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Infrastructure\\Data\\AppDb.cs",
+              "RelativeToolTip": "ReactApp1.Infrastructure\\Data\\AppDb.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T12:21:53.092Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Word.cs",
+              "DocumentMoniker": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Core\\Entities\\Word.cs",
+              "RelativeDocumentMoniker": "ReactApp1.Core\\Entities\\Word.cs",
+              "ToolTip": "C:\\Users\\sklfr\\Desktop\\wordle\\ReactApp1\\ReactApp1.Core\\Entities\\Word.cs",
+              "RelativeToolTip": "ReactApp1.Core\\Entities\\Word.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwBAAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-26T08:43:24.419Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+C:\Users\sklfr\Desktop\wordle\ReactApp1\ReactApp1.Infrastructure\bin\Debug\net8.0\ReactApp1.Infrastructure.deps.json
+C:\Users\sklfr\Desktop\wordle\ReactApp1\ReactApp1.Infrastructure\bin\Debug\net8.0\ReactApp1.Infrastructure.runtimeconfig.json
+C:\Users\sklfr\Desktop\wordle\ReactApp1\ReactApp1.Infrastructure\bin\Debug\net8.0\ReactApp1.Infrastructure.dll
+C:\Users\sklfr\Desktop\wordle\ReactApp1\ReactApp1.Infrastructure\bin\Debug\net8.0\ReactApp1.Infrastructure.pdb
+C:\Users\sklfr\Desktop\wordle\ReactApp1\ReactApp1.Infrastructure\bin\Debug\net8.0\ReactApp1.Core.dll
+C:\Users\sklfr\Desktop\wordle\ReactApp1\ReactApp1.Infrastructure\bin\Debug\net8.0\ReactApp1.Core.pdb
+C:\Users\sklfr\Desktop\wordle\ReactApp1\ReactApp1.Infrastructure\obj\Debug\net8.0\ReactApp1.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\sklfr\Desktop\wordle\ReactApp1\ReactApp1.Infrastructure\obj\Debug\net8.0\ReactApp1.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\sklfr\Desktop\wordle\ReactApp1\ReactApp1.Infrastructure\obj\Debug\net8.0\ReactApp1.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\sklfr\Desktop\wordle\ReactApp1\ReactApp1.Infrastructure\obj\Debug\net8.0\ReactApp1.Infrastructure.AssemblyInfo.cs
+C:\Users\sklfr\Desktop\wordle\ReactApp1\ReactApp1.Infrastructure\obj\Debug\net8.0\ReactApp1.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\sklfr\Desktop\wordle\ReactApp1\ReactApp1.Infrastructure\obj\Debug\net8.0\ReactApp.6187B2DA.Up2Date
+C:\Users\sklfr\Desktop\wordle\ReactApp1\ReactApp1.Infrastructure\obj\Debug\net8.0\ReactApp1.Infrastructure.dll
+C:\Users\sklfr\Desktop\wordle\ReactApp1\ReactApp1.Infrastructure\obj\Debug\net8.0\refint\ReactApp1.Infrastructure.dll
+C:\Users\sklfr\Desktop\wordle\ReactApp1\ReactApp1.Infrastructure\obj\Debug\net8.0\ReactApp1.Infrastructure.pdb
+C:\Users\sklfr\Desktop\wordle\ReactApp1\ReactApp1.Infrastructure\obj\Debug\net8.0\ReactApp1.Infrastructure.genruntimeconfig.cache
+C:\Users\sklfr\Desktop\wordle\ReactApp1\ReactApp1.Infrastructure\obj\Debug\net8.0\ref\ReactApp1.Infrastructure.dll
